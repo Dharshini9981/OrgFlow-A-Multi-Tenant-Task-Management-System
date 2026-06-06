@@ -5,6 +5,12 @@ A multi-tenant task management system with real-time updates, role-based access 
 Built as part of the CDI Internship 2026 submission.
 
 ---
+## 🔗 Live Demo
+https://org-flow-a-multi-tenant-task-manage.vercel.app/
+
+## ⚙️ API Base URL
+https://orgflow-a-multi-tenant-task-management-system-production.up.railway.app/
+
 
 ## Features
 
